@@ -5,7 +5,7 @@ This repository holds the [Fluxions Labs](https://github.com/fluxions-labs) fron
 | Path | Purpose |
 | --- | --- |
 | `profile/README.md` | The organization's front page |
-| `profile/assets/` | Header images for light and dark themes |
+| `profile/assets/` | Animated headers for light and dark themes, with still versions for reduced motion |
 | `brand/` | Logo mark for light and dark backgrounds, avatar, and social preview (1280 × 640) |
 | `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` | Defaults for every project |
 | `.github/` | Default issue forms and pull request template |
@@ -14,7 +14,7 @@ GitHub uses these defaults in any public Fluxions Labs repository that has no ve
 
 ## Updating the front page
 
-When a project's status changes, update both the table and the "What works today" list in `profile/README.md`. Describe only what is on the project's `main` branch.
+When a project's status changes, update its entry in `profile/README.md`. Describe only what is on the project's `main` branch.
 
 To rebuild the social preview after editing `brand/social-preview.svg`, on macOS with Chrome installed:
 
