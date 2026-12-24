@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="t">
-  <title id="t">Fluxions Labs. Intelligence in Motion.</title>
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="24" y="138" font-size="68" font-weight="600" letter-spacing="-1.5" fill="#1f2328">Fluxions Labs</text>
-    <text x="27" y="184" font-size="27" fill="#59636e">Intelligence in Motion.</text>
-  </g>
-  <path d="M700 220C860 220 900 60 1140 50" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M783 212.4 997 65.1" stroke="#c2410c" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="890" cy="138.75" r="7" fill="#c2410c"/>
-  <text x="908" y="176" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" fill="#c2410c">ẋ</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="t"><title id="t">Fluxions Labs. Intelligence in Motion.</title><g transform="translate(24 50) scale(.46512) translate(-84 -84)"><rect x="84" y="84" width="92" height="92" rx="18" fill="#c2410c"/><rect x="210" y="84" width="92" height="92" rx="18" fill="#1f2328"/><rect x="336" y="84" width="92" height="92" rx="18" fill="#1f2328"/><rect x="84" y="210" width="92" height="92" rx="18" fill="#1f2328"/><rect x="210" y="210" width="92" height="92" rx="18" fill="#1f2328"/><rect x="336" y="210" width="92" height="92" rx="18" fill="#1f2328"/><rect x="84" y="336" width="92" height="92" rx="18" fill="#1f2328"/><rect x="210" y="336" width="92" height="92" rx="18" fill="#1f2328"/><rect x="336" y="336" width="92" height="92" rx="18" fill="#1f2328"/><path fill="#1f2328" d="M114 336A96 96 0 0 0 210 240H272V302A96 96 0 0 0 176 398H114Z"/><path fill="#1f2328" d="M240 210A96 96 0 0 0 336 114H398V176A96 96 0 0 0 302 272H240Z"/><path fill="#1f2328" d="M240 336A96 96 0 0 0 336 240H398V302A96 96 0 0 0 302 398H240Z"/></g><g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><text x="222" y="136" font-size="72" font-weight="600" letter-spacing="-1.5" fill="#1f2328">Fluxions Labs</text><text x="226" y="184" font-size="28" fill="#59636e">Intelligence in Motion.</text></g></svg>

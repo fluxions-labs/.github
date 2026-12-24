@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
-  <rect width="1280" height="640" fill="#0d1117"/>
-  <g transform="translate(-672 16) scale(1.6)">
-    <path d="M700 220C860 220 900 60 1140 50" fill="none" stroke="#9198a1" stroke-width="2" stroke-linecap="round"/>
-    <path d="M783 212.4 997 65.1" stroke="#fb923c" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="890" cy="138.75" r="6" fill="#fb923c"/>
-    <text x="906" y="172" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#fb923c">ẋ</text>
-  </g>
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="96" y="500" font-size="84" font-weight="600" letter-spacing="-2" fill="#f0f6fc">Fluxions Labs</text>
-    <text x="100" y="552" font-size="32" fill="#9198a1">Intelligence in Motion.</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640"><rect width="1280" height="640" fill="#0d1117"/><g transform="translate(112 200) scale(.69767) translate(-84 -84)"><rect x="84" y="84" width="92" height="92" rx="18" fill="#fb923c"/><rect x="210" y="84" width="92" height="92" rx="18" fill="#f0f6fc"/><rect x="336" y="84" width="92" height="92" rx="18" fill="#f0f6fc"/><rect x="84" y="210" width="92" height="92" rx="18" fill="#f0f6fc"/><rect x="210" y="210" width="92" height="92" rx="18" fill="#f0f6fc"/><rect x="336" y="210" width="92" height="92" rx="18" fill="#f0f6fc"/><rect x="84" y="336" width="92" height="92" rx="18" fill="#f0f6fc"/><rect x="210" y="336" width="92" height="92" rx="18" fill="#f0f6fc"/><rect x="336" y="336" width="92" height="92" rx="18" fill="#f0f6fc"/><path fill="#f0f6fc" d="M114 336A96 96 0 0 0 210 240H272V302A96 96 0 0 0 176 398H114Z"/><path fill="#f0f6fc" d="M240 210A96 96 0 0 0 336 114H398V176A96 96 0 0 0 302 272H240Z"/><path fill="#f0f6fc" d="M240 336A96 96 0 0 0 336 240H398V302A96 96 0 0 0 302 398H240Z"/></g><g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"><text x="412" y="326" font-size="104" font-weight="600" letter-spacing="-3" fill="#f0f6fc">Fluxions Labs</text><text x="418" y="396" font-size="40" fill="#9198a1">Intelligence in Motion.</text></g></svg>

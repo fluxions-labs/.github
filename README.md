@@ -6,7 +6,7 @@ This repository holds the [Fluxions Labs](https://github.com/fluxions-labs) fron
 | --- | --- |
 | `profile/README.md` | The organization's front page |
 | `profile/assets/` | Header images for light and dark themes |
-| `brand/` | Social preview image (1280 × 640) and its SVG source |
+| `brand/` | Logo mark for light and dark backgrounds, avatar, and social preview (1280 × 640) |
 | `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` | Defaults for every project |
 | `.github/` | Default issue forms and pull request template |
 
