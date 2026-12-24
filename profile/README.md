@@ -38,6 +38,8 @@ gpux train.py
 - Documentation separates what works from what is planned.
 - Simple designs come first. Complexity has to earn its place.
 
+The [handbook](https://github.com/fluxions-labs/handbook) covers our engineering, research and repository standards.
+
 ## Get involved
 
 Bug reports, corrections and pull requests are welcome. Start with the [contributing guide](https://github.com/fluxions-labs/.github/blob/main/CONTRIBUTING.md), and report vulnerabilities through the [security policy](https://github.com/fluxions-labs/.github/blob/main/SECURITY.md).
