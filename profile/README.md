@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fluxions-labs/.github/main/profile/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/fluxions-labs/.github/main/profile/assets/header-light.svg" alt="Fluxions Labs. Intelligence in Motion." width="100%">
+  <img src="https://raw.githubusercontent.com/fluxions-labs/.github/main/profile/assets/header-light.svg" alt="Fluxions Labs. Where computation flows." width="100%">
 </picture>
 
 Fluxions Labs is an independent research and engineering initiative. We build AI and computing systems from the ground up, in the open, to understand how they work and how to make them efficient.
